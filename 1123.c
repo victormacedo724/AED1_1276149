@@ -4,7 +4,8 @@ Nome        : Victor Hugo Ribeiro de Macedo
 Linguagem   : C
 Problema    : 1123
 Data        : 07/12/2026
-Objetivo    : Verificar se é possivel a permutação dos vagões conforme for pedido
+Objetivo    : A direção da Transportadora Dias quer saber qual é o menor custo total, em termos de pedágio, para que o veículo entregue a encomenda na cidade destino, a partir da cidade em que foi consertado, mas com uma restrição adicional:
+se em algum momento o veículo passar por uma das cidades que compõem a sua rota de serviço, ele deve voltar a obedecer a rota de serviço.o
 Dificuldade : dificil (nivel 5)
 Uso de IA   : moderado, mas a logica foi pensada por mim sozinho.
 -------------------------------------------------------------------------- */
