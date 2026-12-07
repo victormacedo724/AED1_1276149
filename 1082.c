@@ -2,7 +2,7 @@
 Disciplina  : Algoritimo e Estrutura de Dados 2026S1
 Nome        : Victor Hugo Ribeiro de Macedo
 Linguagem   : C
-Problema    : 1195
+Problema    : 1082
 Data        : 07/12/2026
 Objetivo    : Com base nestes conceitos, onde cada entrada fornecida que tem a identificação de cada um dos vértices, arestas
                 e as ligações entre os vértices através destas arestas, 
